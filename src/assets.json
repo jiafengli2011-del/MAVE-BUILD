@@ -1,117 +1,117 @@
 {
   "assets/about-studio-exterior-1280.jpg": {
-    "url": "/assets/fd172a6b5509318a9480.webp",
+    "url": "/assets/c8ff619f3d5ff7931052.webp",
     "width": 1280,
     "height": 720,
-    "small": "/assets/85d760ea655ba82efb08.webp",
+    "small": "/assets/c8ff619f3d5ff7931052-960.webp",
     "smallWidth": 960
   },
   "assets/about-studio-exterior-1280.webp": {
-    "url": "/assets/4d186f8787cd8fa0f0b0.webp",
+    "url": "/assets/2e5a92014f3934e7e240.webp",
     "width": 1280,
     "height": 720,
-    "small": "/assets/021be882755fc71cad3e.webp",
+    "small": "/assets/2e5a92014f3934e7e240-960.webp",
     "smallWidth": 960
   },
   "assets/about-studio-exterior-2400.jpg": {
-    "url": "/assets/a0fb15ff5c183bf520af.webp",
-    "width": 1920,
-    "height": 1080,
-    "small": "/assets/e87025a15f1d9696cd8a.webp",
+    "url": "/assets/0a8675ec2123c53f52b8.webp",
+    "width": 2400,
+    "height": 1350,
+    "small": "/assets/0a8675ec2123c53f52b8-960.webp",
     "smallWidth": 960
   },
   "assets/about-studio-exterior-2400.webp": {
-    "url": "/assets/fed037cb2ff75b76d71c.webp",
-    "width": 1920,
-    "height": 1080,
-    "small": "/assets/69c9af247729b9cd7af2.webp",
+    "url": "/assets/5435714bdb7fc747ad6b.webp",
+    "width": 2400,
+    "height": 1350,
+    "small": "/assets/5435714bdb7fc747ad6b-960.webp",
     "smallWidth": 960
   },
   "assets/loft-exterior-view-2-web.jpg": {
-    "url": "/assets/5d149142bd7ce19d1040.webp",
-    "width": 1920,
-    "height": 2400,
-    "small": "/assets/5faef87f0ec3fd8f4a0a.webp",
+    "url": "/assets/7f427f40918c9eb9f090.webp",
+    "width": 2000,
+    "height": 2500,
+    "small": "/assets/7f427f40918c9eb9f090-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-cover-mave-home.jpg": {
-    "url": "/assets/fea1a2bf117251c54307.webp",
+    "url": "/assets/15920c922a44216635ca.webp",
     "width": 1600,
     "height": 899,
-    "small": "/assets/feec76a2d79507024bce.webp",
+    "small": "/assets/15920c922a44216635ca-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-cover-mave-home.webp": {
-    "url": "/assets/fa43d901974718618ff8.webp",
+    "url": "/assets/c2d62271707125229579.webp",
     "width": 1600,
     "height": 899,
-    "small": "/assets/987c676c7adf7d8743d6.webp",
+    "small": "/assets/c2d62271707125229579-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-factory-frames.jpg": {
-    "url": "/assets/64d10fb07e619e0c4354.webp",
+    "url": "/assets/947f9a5ea433bb8fa731.webp",
     "width": 1440,
     "height": 1080,
-    "small": "/assets/9ec72bfa34f930315f81.webp",
+    "small": "/assets/947f9a5ea433bb8fa731-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-factory-frames.webp": {
-    "url": "/assets/5fe88f6ac02fbb4e48f6.webp",
+    "url": "/assets/ab5361e5763ad95d188e.webp",
     "width": 1440,
     "height": 1080,
-    "small": "/assets/4b2c261ddd883eca74c1.webp",
+    "small": "/assets/ab5361e5763ad95d188e-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-factory-module.jpg": {
-    "url": "/assets/94b264188e821e165b8d.webp",
+    "url": "/assets/ff7467977d8e20f327f9.webp",
     "width": 1440,
     "height": 1080,
-    "small": "/assets/89c342b90e56981f70db.webp",
+    "small": "/assets/ff7467977d8e20f327f9-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-factory-module.webp": {
-    "url": "/assets/e5d49f75d1aaad501e76.webp",
+    "url": "/assets/2172784d969a42b1c4bc.webp",
     "width": 1440,
     "height": 1080,
-    "small": "/assets/df1b35e73cc61d92441a.webp",
+    "small": "/assets/2172784d969a42b1c4bc-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-traditional-crew.jpg": {
-    "url": "/assets/b544c5d1c714f85f76d5.webp",
+    "url": "/assets/0c2b65cec0d502d46cab.webp",
     "width": 682,
     "height": 450
   },
   "assets/mvt-traditional-crew.webp": {
-    "url": "/assets/59c621e6018579964714.webp",
+    "url": "/assets/a55b67bf2591a0875cab.webp",
     "width": 682,
     "height": 450
   },
   "assets/mvt-traditional-framing.jpg": {
-    "url": "/assets/95088957b769b4e22d5d.webp",
+    "url": "/assets/c65ec007036055307a8c.webp",
     "width": 1440,
     "height": 811,
-    "small": "/assets/1159cbf1d2a2b74d41de.webp",
+    "small": "/assets/c65ec007036055307a8c-960.webp",
     "smallWidth": 960
   },
   "assets/mvt-traditional-framing.webp": {
-    "url": "/assets/8de182b90cbff4a97fbc.webp",
+    "url": "/assets/fb793feb0465711e4589.webp",
     "width": 1440,
     "height": 811,
-    "small": "/assets/6ebe9f2a17b8ced8d44b.webp",
+    "small": "/assets/fb793feb0465711e4589-960.webp",
     "smallWidth": 960
   },
   "assets/onebed-exterior-view-1-web.jpg": {
-    "url": "/assets/6546f6b5de362bf2a7e1.webp",
-    "width": 1920,
-    "height": 2881,
-    "small": "/assets/81c502103fdc2dedeafb.webp",
+    "url": "/assets/b74783dfdef9324cdb6a.webp",
+    "width": 2000,
+    "height": 3001,
+    "small": "/assets/b74783dfdef9324cdb6a-960.webp",
     "smallWidth": 960
   },
   "assets/studio-exterior-view-2-2-web.jpg": {
-    "url": "/assets/8d6ee5dacabcc6a1c486.webp",
-    "width": 1920,
-    "height": 1280,
-    "small": "/assets/c9c11573901d06515ec0.webp",
+    "url": "/assets/16f6b910a01aec530fc8.webp",
+    "width": 2400,
+    "height": 1600,
+    "small": "/assets/16f6b910a01aec530fc8-960.webp",
     "smallWidth": 960
   },
   "https://i.ibb.co/4R6QnLp7/Loft-Studio-Exterior-View-1.jpg": {
@@ -379,27 +379,27 @@
     "height": 224
   },
   "uploads/mave-logo-beige.png": {
-    "url": "/assets/16a98d626a38eddcf1.png",
+    "url": "/assets/cb340a79f2f40d64430a.webp",
     "width": 940,
     "height": 224
   },
   "uploads/mave-logo-brown.png": {
-    "url": "/assets/fd57d99979d7c39df8.png",
+    "url": "/assets/5faafbc2ca8efb8325d6.webp",
     "width": 940,
     "height": 224
   },
   "assets/hearth-pod-hobby-room-web.jpg": {
-    "url": "/assets/04583ff9cbfd32ea088f.webp",
+    "url": "/assets/6c47626dc588145a7307.webp",
     "width": 1800,
     "height": 1227,
-    "small": "/assets/279f8892410ca014fe5d.webp",
+    "small": "/assets/6c47626dc588145a7307-960.webp",
     "smallWidth": 960
   },
   "assets/hero-render-dark.png": {
-    "url": "/assets/f73c264277a84f94ad92.webp",
-    "width": 1920,
-    "height": 1101,
-    "small": "/assets/0c4fd18ba284b16e4220.webp",
+    "url": "/assets/9693ab9596eafc969cdb.webp",
+    "width": 2560,
+    "height": 1468,
+    "small": "/assets/9693ab9596eafc969cdb-960.webp",
     "smallWidth": 960
   },
   "assets/hearth-pod-floor-plan.jpg": {
@@ -415,17 +415,197 @@
     "height": 1484
   },
   "uploads/Loft Studio_Exterior View 1.jpg": {
-    "url": "/assets/bd05ebddaaefc2ba6ddf.webp",
-    "width": 1920,
-    "height": 2561,
-    "small": "/assets/264eff1441b288fda7cb.webp",
+    "url": "/assets/fb214a8f48bee61adfed.webp",
+    "width": 2262,
+    "height": 3017,
+    "small": "/assets/fb214a8f48bee61adfed-960.webp",
     "smallWidth": 960
   },
   "uploads/Loft Studio_Interior View-web.jpg": {
-    "url": "/assets/b5be37c22839b82aa1c2.webp",
+    "url": "/assets/942210f976f0da396c97.webp",
     "width": 1600,
     "height": 900,
-    "small": "/assets/1f5e680e544e30f29fc1.webp",
+    "small": "/assets/942210f976f0da396c97-960.webp",
+    "smallWidth": 960
+  },
+  "assets/saved-studio-sub-ext.webp": {
+    "url": "/assets/3c22534767a792edf398.webp",
+    "width": 1200,
+    "height": 675
+  },
+  "assets/blog-cost-1.jpg": {
+    "url": "/assets/f93661ec77cdd57272f8.webp",
+    "width": 2560,
+    "height": 1707,
+    "small": "/assets/f93661ec77cdd57272f8-960.webp",
+    "smallWidth": 960
+  },
+  "assets/blog-cost-3.jpg": {
+    "url": "/assets/279365b14d4a6e54904e.webp",
+    "width": 2560,
+    "height": 3200,
+    "small": "/assets/279365b14d4a6e54904e-960.webp",
+    "smallWidth": 960
+  },
+  "assets/blog-cost-5.jpg": {
+    "url": "/assets/374fd335ae632cc10762.webp",
+    "width": 2560,
+    "height": 1920,
+    "small": "/assets/374fd335ae632cc10762-960.webp",
+    "smallWidth": 960
+  },
+  "assets/grove-pod-exterior.jpg": {
+    "url": "/assets/5673914408cc1556a032.webp",
+    "width": 1023,
+    "height": 1384,
+    "small": "/assets/5673914408cc1556a032-960.webp",
+    "smallWidth": 960
+  },
+  "assets/grove-pod-hero.jpg": {
+    "url": "/assets/ed89db2387fc77a04fb8.webp",
+    "width": 2550,
+    "height": 1650,
+    "small": "/assets/ed89db2387fc77a04fb8-960.webp",
+    "smallWidth": 960
+  },
+  "assets/grove-pod-interior.png": {
+    "url": "/assets/cf0e6a890bdb0d45f7a6.webp",
+    "width": 1519,
+    "height": 1035,
+    "small": "/assets/cf0e6a890bdb0d45f7a6-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-one-bedroom-bedroom.jpg": {
+    "url": "/assets/a2e0753ab046d767e732.webp",
+    "width": 2560,
+    "height": 1448,
+    "small": "/assets/a2e0753ab046d767e732-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-pod-exterior.jpg": {
+    "url": "/assets/4752395d1ac53b039ac7.webp",
+    "width": 1023,
+    "height": 1384,
+    "small": "/assets/4752395d1ac53b039ac7-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-pod-hero.jpg": {
+    "url": "/assets/42a7261d7273f2fdb726.webp",
+    "width": 2550,
+    "height": 1650,
+    "small": "/assets/42a7261d7273f2fdb726-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-studio-exterior-3-2.jpg": {
+    "url": "/assets/fb41afb962c7246804fb.webp",
+    "width": 2560,
+    "height": 1468,
+    "small": "/assets/fb41afb962c7246804fb-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-studio-exterior-3.jpg": {
+    "url": "/assets/35a9a3a04164c5e23ff9.webp",
+    "width": 2560,
+    "height": 1467,
+    "small": "/assets/35a9a3a04164c5e23ff9-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-exterior.jpg": {
+    "url": "/assets/70920c3ca51b74611cd7.webp",
+    "width": 2560,
+    "height": 3405,
+    "small": "/assets/70920c3ca51b74611cd7-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-floor-plan-v2.png": {
+    "url": "/assets/d3c2f04e0fc78b836b54.webp",
+    "width": 2193,
+    "height": 1263,
+    "small": "/assets/d3c2f04e0fc78b836b54-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-hero.jpg": {
+    "url": "/assets/aee18714780a54176fa4.webp",
+    "width": 2560,
+    "height": 1451,
+    "small": "/assets/aee18714780a54176fa4-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-living.jpg": {
+    "url": "/assets/a38f4a8ed6a81ee8c2fb.webp",
+    "width": 1640,
+    "height": 959,
+    "small": "/assets/a38f4a8ed6a81ee8c2fb-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-primary-bedroom.jpg": {
+    "url": "/assets/879772723071afe32817.webp",
+    "width": 2560,
+    "height": 1440,
+    "small": "/assets/879772723071afe32817-960.webp",
+    "smallWidth": 960
+  },
+  "assets/hearth-two-bedroom-second-bedroom.jpg": {
+    "url": "/assets/467cd0abe191ad8aca36.webp",
+    "width": 1200,
+    "height": 675,
+    "small": "/assets/467cd0abe191ad8aca36-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/1B1B_Living%20Room.jpg": {
+    "url": "/assets/f5ad851d5bd198419143.webp",
+    "width": 2560,
+    "height": 1441,
+    "small": "/assets/f5ad851d5bd198419143-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/1B1B_Living Room.jpg": {
+    "url": "/assets/f5ad851d5bd198419143.webp",
+    "width": 2560,
+    "height": 1441,
+    "small": "/assets/f5ad851d5bd198419143-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Interior_1.2.jpg": {
+    "url": "/assets/4e731bf24695e7da4f1a.webp",
+    "width": 2038,
+    "height": 1389,
+    "small": "/assets/4e731bf24695e7da4f1a-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Loft%20Studio_Exterior%20View%201.jpg": {
+    "url": "/assets/fb214a8f48bee61adfed.webp",
+    "width": 2262,
+    "height": 3017,
+    "small": "/assets/fb214a8f48bee61adfed-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Studio_Exterior%20View%203.2.jpg": {
+    "url": "/assets/2384a655a55c1c3c0e5d.webp",
+    "width": 2560,
+    "height": 1467,
+    "small": "/assets/2384a655a55c1c3c0e5d-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Studio_Exterior View 3.2.jpg": {
+    "url": "/assets/2384a655a55c1c3c0e5d.webp",
+    "width": 2560,
+    "height": 1467,
+    "small": "/assets/2384a655a55c1c3c0e5d-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Studio_Exterior%20View%203.jpg": {
+    "url": "/assets/19c87ffa88050158bff3.webp",
+    "width": 2560,
+    "height": 1467,
+    "small": "/assets/19c87ffa88050158bff3-960.webp",
+    "smallWidth": 960
+  },
+  "uploads/Studio_Exterior View 3.jpg": {
+    "url": "/assets/19c87ffa88050158bff3.webp",
+    "width": 2560,
+    "height": 1467,
+    "small": "/assets/19c87ffa88050158bff3-960.webp",
     "smallWidth": 960
   }
 }

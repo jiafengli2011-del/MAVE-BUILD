@@ -32,7 +32,7 @@ export function makeLlms(routes){
 
 - Hearth Pod is offered as a pre-assembled pod package. The extent of factory assembly and any on-site installation are confirmed for each project.
 - Grove Pod is offered as a panelized shell package for on-site assembly. Bath fixtures, MEP equipment, finishes and furniture shown in renderings are not included in the base price.
-- Hearth Studio, Grove Studio, and Hearth One Bedroom are offered as complete shell packages with construction drawings; they are not delivered as completed, installed homes at their listed package prices.
+- Hearth Studio, Grove Studio, Hearth One Bedroom, and Hearth Two Bedroom are offered as complete shell packages with construction drawings; they are not delivered as completed, installed homes at their listed package prices.
 - Published figures are starting prices in US dollars (USD), not fixed all-inclusive project totals. The lowest currently published model starting price is USD ${lowest.minimumPrice.toLocaleString('en-US')} for ${lowest.name}.
 - MAVE prepares an individual quotation for each project. Confirm the selected product, configuration, delivery terms, installation, site work, utilities, taxes, and any other project-specific costs in that quotation.
 - Shipping is quoted separately based on actual shipping costs and delivery location. Applicable taxes are not included in the listed price.
