@@ -40,7 +40,7 @@
     },
     "hearth-two-bedroom": {
       "name": "Hearth Two Bedroom",
-      "minimumPrice": 130550,
+      "minimumPrice": 129000,
       "areaSqFt": 750,
       "delivery": "Complete shell package and construction drawings",
       "format": "kit"
