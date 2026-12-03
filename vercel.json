@@ -17,6 +17,10 @@
       "destination": "/models/hearth-one-bedroom/index.html"
     },
     {
+      "source": "/models/hearth-two-bedroom",
+      "destination": "/models/hearth-two-bedroom/index.html"
+    },
+    {
       "source": "/models/hearth-pod",
       "destination": "/models/hearth-pod/index.html"
     },

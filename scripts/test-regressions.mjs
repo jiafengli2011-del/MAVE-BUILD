@@ -11,7 +11,7 @@ const assets=JSON.parse(await readFile('src/assets.json','utf8'));
 const picture=about.document.querySelector('[data-parallax] picture');
 assert.ok(picture,'About retains the new responsive image');
 assert.equal(picture.querySelector('img').getAttribute('src'),assets['assets/about-studio-exterior-2400.jpg'].url);
-for(const id of ['hearth-studio','grove-studio','hearth-one-bedroom','hearth-pod','grove-pod']){
+for(const id of ['hearth-studio','grove-studio','hearth-one-bedroom','hearth-two-bedroom','hearth-pod','grove-pod']){
  const w=await load(id,'/models/'+id),plan=w.document.querySelector('.mv-floorplan-img-wrap');
  assert.ok(plan,'Model has a floor plan');assert.equal(plan.querySelector('img').style.objectFit,'contain');
  assert.ok(w.document.body.textContent.includes('Quoted separately based on actual shipping costs and delivery location.'));

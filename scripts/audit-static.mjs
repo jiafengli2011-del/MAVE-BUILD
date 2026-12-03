@@ -37,4 +37,4 @@ for(const m of llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)){
 if(!llms.includes('individual quotation')||!llms.includes('not fixed all-inclusive project totals'))failures.push('llms.txt missing quotation qualification');
 for(const r of routes){const{document}=parseHTML(await readFile(r.path==='/'?'public/index.html':join('public',r.path.slice(1),'index.html'),'utf8'));for(const a of document.querySelectorAll('a[href^="/#"]'))if(!home.getElementById(a.getAttribute('href').slice(2)))failures.push('Missing home anchor '+a.getAttribute('href'));}
 for(const m of(await readFile('public/assets/fonts.css','utf8')).matchAll(/url\(["']?([^"')]+)["']?\)/g))try{await access(join('public',m[1]));}catch{failures.push('Missing font '+m[1]);}
-if(failures.length)throw new Error(failures.join('\n'));console.log('PASS: 10 complete static pages.');
+if(failures.length)throw new Error(failures.join('\n'));console.log(`PASS: ${routes.length} complete static pages.`);

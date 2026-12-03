@@ -24,6 +24,12 @@
     "title": "Hearth One Bedroom | MAVE"
   },
   {
+    "id": "hearth-two-bedroom",
+    "source": "src/pages/hearth-two-bedroom.dc.html",
+    "path": "/models/hearth-two-bedroom",
+    "title": "Hearth Two Bedroom | MAVE"
+  },
+  {
     "id": "hearth-pod",
     "source": "src/pages/hearth-pod.dc.html",
     "path": "/models/hearth-pod",
